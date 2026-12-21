@@ -28,7 +28,8 @@ Die Startseite zeigt, was ansteht: überfällige Rechnungen, ungeprüfte Belege,
 
 ### Rechnungen
 
-- Rechnungen als PDF mit eingebetteten E-Rechnungsdaten (ZUGFeRD), auf Wunsch mit QR-Code zum Bezahlen
+- Rechnungen als PDF mit eingebetteten E-Rechnungsdaten (ZUGFeRD)
+- Aussehen der Rechnung anpassbar: Farben, Schrift, Aufbau, QR-Code zum Bezahlen. Wie das geht, zeigt die Anleitung **[Rechnung selbst gestalten](rechnung-gestalten.md)**
 - Monatsabrechnung für alle Pferde auf einmal, bei Ein- und Auszug tagesgenau
 - Dauerrechnungen, Zahlungserinnerungen und Mahnungen
 - Versand per Mail an Kunden und an DATEV
@@ -39,7 +40,9 @@ Die Startseite zeigt, was ansteht: überfällige Rechnungen, ungeprüfte Belege,
 <details>
 <summary>So sieht eine fertige Rechnung aus</summary>
 
-![Beispielrechnung mit Briefkopf, Positionen und QR-Code zum Bezahlen](bilder/beispielrechnung.png)
+Die mitgelieferte Vorlage ist bewusst schlicht. Mit einer eigenen Vorlage sieht die Rechnung so aus, wie du sie haben willst: [Rechnung selbst gestalten](rechnung-gestalten.md).
+
+![Beispielrechnung mit Briefkopf, Positionen und Summen](bilder/beispielrechnung.png)
 
 </details>
 
