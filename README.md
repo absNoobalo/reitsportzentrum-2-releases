@@ -121,7 +121,7 @@ Vor jeder Version laufen diese Prüfungen automatisch. Fällt eine durch, ersche
 
 - **Tests:** über 100 automatische Tests unter Windows und Linux, unter anderem für Beträge, Steuern und die Datensicherung.
 - **Sicherheit:** Alle verwendeten Bibliotheken werden mit der öffentlichen Liste bekannter Sicherheitslücken [RustSec](https://rustsec.org) abgeglichen.
-- **E-Rechnung und PDF/A-3:** Musterrechnungen werden mit [Mustang](https://www.mustangproject.org), einem freien Prüfprogramm für ZUGFeRD, gegen die europäische Norm EN 16931 und das Archivformat PDF/A-3 geprüft. Geprüft wird die mitgelieferte Vorlage, nicht deine eigene.
+- **E-Rechnung und PDF/A-3:** Musterrechnungen werden mit [Mustang](https://www.mustangproject.org), einem freien Prüfprogramm für ZUGFeRD, gegen die europäische Norm EN 16931 und das Archivformat PDF/A-3 geprüft.
 
 ## Hinweise
 
