@@ -53,7 +53,7 @@ Die Startseite listet auf, was zu tun ist, zum Beispiel überfällige Rechnungen
 
 - Papierbelege stapelweise scannen: Aufgeklebte Trennsticker zeigen dem Programm, wo ein neuer Beleg beginnt
 - Schiefe oder auf dem Kopf stehende Seiten werden gerade gerichtet, leere Rückseiten weggelassen
-- PDF-Rechnungen und Fotos aus dem Mail-Postfach holen
+- Mail-Eingang: Das Programm ruft dein Postfach ab und sammelt PDF-Rechnungen und Fotos aus den Anhängen. Du wählst aus, was ein Beleg ist. Im Postfach wird dabei nichts gelöscht oder verschoben
 - Geprüfte Belege per Mail an DATEV senden
 
 ![Einen gescannten Beleg prüfen](bilder/belege-pruefen.png)
