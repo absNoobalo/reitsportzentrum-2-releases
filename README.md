@@ -102,7 +102,7 @@ Eine Installation ist nicht nötig. Lege die Datei in einen Ordner, in dem sie b
 4. In **Verträge** unter **Standardtext** deinen Vertragstext eintragen oder importieren.
 5. Für den Mailversand unter **Einstellungen → Mail an DATEV** dein Mailkonto eintragen.
 
-Eine ausführliche Anleitung steht im Programm unter **Hilfe**.
+Jede Funktion ist im Programm unter **Hilfe** beschrieben, mit einem eigenen Reiter für jedes Modul.
 
 ## Deine Daten
 
