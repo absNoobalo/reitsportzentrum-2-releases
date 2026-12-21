@@ -6,6 +6,7 @@
 ![Linux AppImage](https://img.shields.io/badge/Linux-AppImage-624e42?style=flat-square)
 ![E-Rechnung ZUGFeRD](https://img.shields.io/badge/E--Rechnung-ZUGFeRD-786350?style=flat-square)
 ![Sprache Deutsch](https://img.shields.io/badge/Sprache-Deutsch-786350?style=flat-square)
+![Programmiert in Rust](https://img.shields.io/badge/Programmiert%20in-Rust-624e42?style=flat-square&logo=rust&logoColor=white)
 <!-- Nach der ersten öffentlichen Version einschalten (diese Zeile und die letzte entfernen):
 [![Neueste Version](https://img.shields.io/github/v/release/absNoobalo/reitsportzentrum-2-releases?style=flat-square&label=Version&color=2f7d4f)](../../releases/latest)
 ![Downloads](https://img.shields.io/github/downloads/absNoobalo/reitsportzentrum-2-releases/total?style=flat-square&label=Downloads&color=2f7d4f)
