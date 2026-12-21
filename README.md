@@ -9,6 +9,10 @@
 <!-- Nach der ersten öffentlichen Version einschalten (diese Zeile und die letzte entfernen):
 [![Neueste Version](https://img.shields.io/github/v/release/absNoobalo/reitsportzentrum-2-releases?style=flat-square&label=Version&color=2f7d4f)](../../releases/latest)
 ![Downloads](https://img.shields.io/github/downloads/absNoobalo/reitsportzentrum-2-releases/total?style=flat-square&label=Downloads&color=2f7d4f)
+[![Tests](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2FabsNoobalo%2Freitsportzentrum-2-releases%2Fmain%2Fbadges%2Ftests.json)](#wie-das-programm-geprüft-wird)
+[![Sicherheit](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2FabsNoobalo%2Freitsportzentrum-2-releases%2Fmain%2Fbadges%2Fsicherheit.json)](#wie-das-programm-geprüft-wird)
+[![E-Rechnung EN 16931](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2FabsNoobalo%2Freitsportzentrum-2-releases%2Fmain%2Fbadges%2Fe-rechnung.json)](#wie-das-programm-geprüft-wird)
+[![PDF/A-3](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2FabsNoobalo%2Freitsportzentrum-2-releases%2Fmain%2Fbadges%2Fpdf-a.json)](#wie-das-programm-geprüft-wird)
 -->
 
 Rechnungen, Belege und Pferdepensionsverträge für Reitställe und Pensionsbetriebe, in einem Programm für Windows und Linux. Deine Daten bleiben auf deinem Rechner, ein Benutzerkonto brauchst du nicht.
@@ -106,6 +110,14 @@ Eine ausführliche Anleitung steht im Programm unter **Hilfe**.
 ## Aktualisieren
 
 Gibt es eine neue Version, steht das im Programm links unten. Installieren kannst du sie unter **Einstellungen → Updates**. Macht sie Probleme, führt **Vorherige Version** dort wieder zurück.
+
+## Wie das Programm geprüft wird
+
+Vor jeder Version laufen diese Prüfungen automatisch. Fällt eine durch, erscheint die Version nicht.
+
+- **Tests:** über 100 automatische Tests, zum Beispiel für Beträge, Steuern und Datensicherung, unter Windows und Linux.
+- **Sicherheit:** Alle verwendeten Bibliotheken werden mit der öffentlichen Liste bekannter Sicherheitslücken [RustSec](https://rustsec.org) abgeglichen.
+- **E-Rechnung und PDF/A-3:** Das unabhängige Programm [Mustang](https://www.mustangproject.org) prüft Musterrechnungen gegen die europäische Norm EN 16931 und das Archivformat PDF/A-3. Geprüft wird die mitgelieferte Vorlage, nicht deine eigene.
 
 ## Gut zu wissen
 
