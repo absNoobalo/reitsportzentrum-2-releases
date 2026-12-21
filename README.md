@@ -131,4 +131,4 @@ Vor jeder Version laufen diese Prüfungen automatisch. Fällt eine durch, ersche
 - Alle Namen, Pferde, Anschriften und Beträge in den Bildern sind erfunden.
 - DATEV ist eine Marke der DATEV eG. Das Programm steht in keiner Verbindung zu DATEV.
 
-Alle Rechte vorbehalten. Die Lizenzen der verwendeten Bibliotheken und Schriften stehen im Programm unter **Hilfe**.
+Das Programm ist kostenlos und darf unverändert weitergegeben werden. Die genauen Bedingungen stehen in [LICENSE](LICENSE), die Lizenzen der verwendeten Bibliotheken und Schriften im Programm unter **Hilfe → Über das Programm**.
