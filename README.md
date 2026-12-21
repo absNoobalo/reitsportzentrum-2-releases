@@ -71,6 +71,13 @@ Die mitgelieferte Vorlage ist bewusst schlicht. Mit einer eigenen Vorlage sieht 
 
 ![Ein fertiger Vertrag, dessen Unterschrift noch fehlt](bilder/vertraege.png)
 
+## Was du brauchst
+
+- **Rechner:** Windows 10 oder 11, oder Linux, jeweils 64 Bit.
+- **Drucker:** jeder, der auf deinem Rechner schon druckt. Das Programm druckt über das Betriebssystem auf dem Standarddrucker. Für die Trennsticker brauchst du Etikettenbögen vom Typ Avery L7120-25.
+- **Scanner (nur für Belege):** ein Scanner oder Multifunktionsgerät im selben Netzwerk wie der Rechner, per WLAN oder Kabel, das den Standard eSCL beherrscht. Er heißt oft auch „AirScan“ oder „Mopria Scan“, die meisten neueren Geräte können das. Über USB angeschlossene Scanner erkennt das Programm nicht. Ganz ohne Scanner nimmst du PDF-Rechnungen und Fotos auf.
+- **Mailkonto (nur für den Versand):** ein Konto mit SMTP-Zugang, für den Mail-Eingang auch mit IMAP. Konten von Microsoft (Outlook.com, Microsoft 365) lassen die Anmeldung mit Passwort meist nicht mehr zu.
+
 ## Starten
 
 Eine Installation ist nicht nötig. Lege die Datei in einen Ordner, in dem sie bleiben kann.
@@ -98,8 +105,6 @@ Eine Installation ist nicht nötig. Lege die Datei in einen Ordner, in dem sie b
 5. Für den Mailversand unter **Einstellungen → Mail an DATEV** dein Mailkonto eintragen.
 
 Eine ausführliche Anleitung steht im Programm unter **Hilfe**.
-
-**Zum Scannen** brauchst du ein Gerät im selben Netzwerk, das eSCL unterstützt (oft „AirScan“ genannt). Ohne Scanner kannst du PDF-Dateien aufnehmen.
 
 ## Deine Daten
 
