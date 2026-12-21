@@ -16,7 +16,7 @@
 [![PDF/A-3](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2FabsNoobalo%2Freitsportzentrum-2-releases%2Fmain%2Fbadges%2Fpdf-a.json)](#wie-das-programm-geprüft-wird)
 -->
 
-Rechnungen, Belege und Pferdepensionsverträge für Reitställe und Pensionsbetriebe, in einem Programm für Windows und Linux. Deine Daten bleiben auf deinem Rechner, ein Benutzerkonto brauchst du nicht.
+Rechnungen, Belege und Pferdepensionsverträge für Reitställe und Pensionsbetriebe, in einem Programm für Windows und Linux. Die Daten liegen in einem Ordner deiner Wahl. Ein Benutzerkonto ist nicht nötig.
 
 **[Neueste Version herunterladen](../../releases/latest)**
 
@@ -27,14 +27,14 @@ Rechnungen, Belege und Pferdepensionsverträge für Reitställe und Pensionsbetr
 
 ![Startseite mit offenen Rechnungen, Belegen, Verträgen und der Liste „Heute zu tun“](bilder/startseite.png)
 
-Die Startseite zeigt, was ansteht: überfällige Rechnungen, ungeprüfte Belege, fehlende Unterschriften. Ein Klick auf „Öffnen“ führt direkt zur passenden Stelle.
+Die Startseite listet auf, was zu tun ist, zum Beispiel überfällige Rechnungen oder ungeprüfte Belege. „Öffnen“ springt zur passenden Stelle im Programm.
 
 ## Was das Programm kann
 
 ### Rechnungen
 
 - Rechnungen als PDF mit eingebetteten E-Rechnungsdaten (ZUGFeRD)
-- Aussehen der Rechnung anpassbar: Farben, Schrift, Aufbau, QR-Code zum Bezahlen. Wie das geht, zeigt die Anleitung **[Rechnung selbst gestalten](rechnung-gestalten.md)**
+- Eigene Rechnungsvorlage möglich, etwa mit anderen Farben, anderer Schrift oder QR-Code zum Bezahlen, siehe [Rechnung selbst gestalten](rechnung-gestalten.md)
 - Monatsabrechnung für alle Pferde auf einmal, bei Ein- und Auszug tagesgenau
 - Dauerrechnungen, Zahlungserinnerungen und Mahnungen
 - Versand per Mail an Kunden und an DATEV
@@ -44,8 +44,6 @@ Die Startseite zeigt, was ansteht: überfällige Rechnungen, ungeprüfte Belege,
 
 <details>
 <summary>So sieht eine fertige Rechnung aus</summary>
-
-Die mitgelieferte Vorlage ist bewusst schlicht. Mit einer eigenen Vorlage sieht die Rechnung so aus, wie du sie haben willst: [Rechnung selbst gestalten](rechnung-gestalten.md).
 
 ![Beispielrechnung mit Briefkopf, Positionen und Summen](bilder/beispielrechnung.png)
 
@@ -65,9 +63,9 @@ Die mitgelieferte Vorlage ist bewusst schlicht. Mit einer eigenen Vorlage sieht 
 ### Verträge
 
 - Pferdepensionsverträge mit den Kunden und Pferden aus den Rechnungen erstellen und drucken
-- Preisänderungen als Nachtrag und Kündigungen, die Rechnungen übernimmt beides
+- Nachträge bei Preisänderungen und Kündigungen; beides wird in die Rechnungen übernommen
 - Stallblatt je Pferd mit Notfallnummer und Tierarzt
-- Dein eigener Vertragstext: Das Programm bringt keinen mit, du schreibst ihn selbst oder importierst ihn
+- Der Vertragstext ist nicht enthalten. Du schreibst ihn im Programm oder importierst ihn aus einer Datei
 
 ![Ein fertiger Vertrag, dessen Unterschrift noch fehlt](bilder/vertraege.png)
 
@@ -75,7 +73,7 @@ Die mitgelieferte Vorlage ist bewusst schlicht. Mit einer eigenen Vorlage sieht 
 
 - **Rechner:** Windows 10 oder 11, oder Linux, jeweils 64 Bit.
 - **Drucker:** jeder, der auf deinem Rechner schon druckt. Das Programm druckt über das Betriebssystem auf dem Standarddrucker. Für die Trennsticker brauchst du Etikettenbögen vom Typ Avery L7120-25.
-- **Scanner (nur für Belege):** ein Scanner oder Multifunktionsgerät im selben Netzwerk wie der Rechner, per WLAN oder Kabel, das den Standard eSCL beherrscht. Er heißt oft auch „AirScan“ oder „Mopria Scan“, die meisten neueren Geräte können das. Über USB angeschlossene Scanner erkennt das Programm nicht. Ganz ohne Scanner nimmst du PDF-Rechnungen und Fotos auf.
+- **Scanner (nur für Belege):** ein Scanner oder Multifunktionsgerät im selben Netzwerk wie der Rechner, per WLAN oder Kabel, das den Standard eSCL beherrscht. Hersteller nennen das oft „AirScan“ oder „Mopria Scan“. Über USB angeschlossene Scanner erkennt das Programm nicht. Ohne Scanner lassen sich nur PDF-Dateien und Fotos aufnehmen.
 - **Mailkonto (nur für den Versand):** ein Konto mit SMTP-Zugang, für den Mail-Eingang auch mit IMAP. Konten von Microsoft (Outlook.com, Microsoft 365) lassen die Anmeldung mit Passwort meist nicht mehr zu.
 
 ## Starten
@@ -111,7 +109,7 @@ Eine ausführliche Anleitung steht im Programm unter **Hilfe**.
 - Rechnungen, Belege und Verträge liegen in dem Ordner, den du gewählt hast.
 - Das Programm geht nur ins Internet, um nach neuen Versionen zu suchen und um über dein eigenes Mailkonto Mails zu senden oder abzurufen. Die automatische Suche nach Versionen lässt sich abschalten.
 - Das Mailpasswort liegt im Schlüsselspeicher deines Systems, nicht in den Programmdaten.
-- **Sichere regelmäßig:** **Jetzt sichern …** auf der Startseite schreibt alles in eine ZIP-Datei. Lege sie auf einen USB-Stick oder ein anderes Laufwerk.
+- **Jetzt sichern …** auf der Startseite schreibt alle Daten in eine ZIP-Datei. Lege sie regelmäßig auf einen USB-Stick oder ein anderes Laufwerk.
 
 ## Aktualisieren
 
@@ -121,11 +119,11 @@ Gibt es eine neue Version, steht das im Programm links unten. Installieren kanns
 
 Vor jeder Version laufen diese Prüfungen automatisch. Fällt eine durch, erscheint die Version nicht.
 
-- **Tests:** über 100 automatische Tests, zum Beispiel für Beträge, Steuern und Datensicherung, unter Windows und Linux.
+- **Tests:** über 100 automatische Tests unter Windows und Linux, unter anderem für Beträge, Steuern und die Datensicherung.
 - **Sicherheit:** Alle verwendeten Bibliotheken werden mit der öffentlichen Liste bekannter Sicherheitslücken [RustSec](https://rustsec.org) abgeglichen.
-- **E-Rechnung und PDF/A-3:** Das unabhängige Programm [Mustang](https://www.mustangproject.org) prüft Musterrechnungen gegen die europäische Norm EN 16931 und das Archivformat PDF/A-3. Geprüft wird die mitgelieferte Vorlage, nicht deine eigene.
+- **E-Rechnung und PDF/A-3:** Musterrechnungen werden mit [Mustang](https://www.mustangproject.org), einem freien Prüfprogramm für ZUGFeRD, gegen die europäische Norm EN 16931 und das Archivformat PDF/A-3 geprüft. Geprüft wird die mitgelieferte Vorlage, nicht deine eigene.
 
-## Gut zu wissen
+## Hinweise
 
 - Das Programm ersetzt keine Steuer- oder Rechtsberatung. Prüfe Rechnungen vor dem Festschreiben und lass deinen Vertragstext anwaltlich ansehen.
 - Alle Namen, Pferde, Anschriften und Beträge in den Bildern sind erfunden.

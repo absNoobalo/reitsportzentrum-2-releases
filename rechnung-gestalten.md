@@ -1,6 +1,6 @@
 # Rechnung selbst gestalten
 
-Schrift, Farben, Logo und Aufbau der Rechnung bestimmt eine Vorlage. Das ist eine Textdatei mit der Endung `.typ`, geschrieben in der Sprache [Typst](https://typst.app/docs). Für kleine Änderungen brauchst du keine Vorkenntnisse, du tauschst nur einzelne Werte aus.
+Schrift, Farben, Logo und Aufbau der Rechnung bestimmt eine Vorlage. Das ist eine Textdatei mit der Endung `.typ`, geschrieben in der Sprache [Typst](https://typst.app/docs). Für die Beispiele unten tauschst du nur einzelne Werte aus.
 
 | Mitgelieferte Vorlage | Nach den vier Beispielen unten |
 |---|---|
@@ -14,7 +14,7 @@ Schrift, Farben, Logo und Aufbau der Rechnung bestimmt eine Vorlage. Das ist ein
 4. Im Programm auf **Vorlage einsetzen …** klicken und die Datei auswählen.
 5. Mit **Vorschau als PDF** ansehen. Dafür muss es mindestens eine Rechnung geben, ein Entwurf genügt.
 
-Nach jeder weiteren Änderung wiederholst du die Schritte 4 und 5. Vor dem Übernehmen erzeugt das Programm eine Proberechnung. Klappt das nicht, bleibt alles beim Alten, und du siehst, woran es liegt.
+Nach jeder weiteren Änderung wiederholst du die Schritte 4 und 5. Vor dem Übernehmen erzeugt das Programm eine Proberechnung. Schlägt sie fehl, bleibt die bisherige Vorlage aktiv, und das Programm zeigt den Fehler an.
 
 Gefällt dir das Ergebnis nicht, führt **Eigene Vorlage entfernen** zurück zur mitgelieferten. Schon festgeschriebene Rechnungen ändern sich nicht.
 
