@@ -7,14 +7,12 @@
 ![E-Rechnung ZUGFeRD](https://img.shields.io/badge/E--Rechnung-ZUGFeRD-786350?style=flat-square)
 ![Sprache Deutsch](https://img.shields.io/badge/Sprache-Deutsch-786350?style=flat-square)
 ![Programmiert in Rust](https://img.shields.io/badge/Programmiert%20in-Rust-624e42?style=flat-square&logo=rust&logoColor=white)
-<!-- Nach der ersten öffentlichen Version einschalten (diese Zeile und die letzte entfernen):
 [![Neueste Version](https://img.shields.io/github/v/release/absNoobalo/reitsportzentrum-2-releases?style=flat-square&label=Version&color=2f7d4f)](../../releases/latest)
 ![Downloads](https://img.shields.io/github/downloads/absNoobalo/reitsportzentrum-2-releases/total?style=flat-square&label=Downloads&color=2f7d4f)
 [![Tests](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2FabsNoobalo%2Freitsportzentrum-2-releases%2Fmain%2Fbadges%2Ftests.json)](#wie-das-programm-geprüft-wird)
 [![Sicherheit](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2FabsNoobalo%2Freitsportzentrum-2-releases%2Fmain%2Fbadges%2Fsicherheit.json)](#wie-das-programm-geprüft-wird)
 [![E-Rechnung EN 16931](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2FabsNoobalo%2Freitsportzentrum-2-releases%2Fmain%2Fbadges%2Fe-rechnung.json)](#wie-das-programm-geprüft-wird)
 [![PDF/A-3](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2FabsNoobalo%2Freitsportzentrum-2-releases%2Fmain%2Fbadges%2Fpdf-a.json)](#wie-das-programm-geprüft-wird)
--->
 
 Rechnungen, Belege und Pferdepensionsverträge für Reitställe und Pensionsbetriebe, in einem Programm für Windows und Linux. Die Daten liegen in einem Ordner deiner Wahl. Ein Benutzerkonto ist nicht nötig.
 
