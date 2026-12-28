@@ -14,7 +14,7 @@
 [![E-Rechnung EN 16931](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2FabsNoobalo%2Freitsportzentrum-2-releases%2Fmain%2Fbadges%2Fe-rechnung.json)](#wie-das-programm-geprüft-wird)
 [![PDF/A-3](https://img.shields.io/endpoint?style=flat-square&url=https%3A%2F%2Fraw.githubusercontent.com%2FabsNoobalo%2Freitsportzentrum-2-releases%2Fmain%2Fbadges%2Fpdf-a.json)](#wie-das-programm-geprüft-wird)
 
-Rechnungen, Belege und Pferdepensionsverträge für Reitställe und Pensionsbetriebe, in einem Programm für Windows und Linux. Die Daten liegen in einem Ordner deiner Wahl. Ein Benutzerkonto ist nicht nötig.
+Rechnungen, Belege, Pensionsverträge und Pferdekaufverträge für Reitställe und Pensionsbetriebe, in einem Programm für Windows und Linux. Die Daten liegen in einem Ordner deiner Wahl. Ein Benutzerkonto ist nicht nötig.
 
 **[Neueste Version herunterladen](../../releases/latest)**
 
@@ -33,10 +33,11 @@ Die Startseite listet auf, was zu tun ist, zum Beispiel überfällige Rechnungen
 
 - Rechnungen als PDF mit eingebetteten E-Rechnungsdaten (ZUGFeRD)
 - Eigene Rechnungsvorlage möglich, etwa mit anderen Farben, anderer Schrift oder QR-Code zum Bezahlen, siehe [Rechnung selbst gestalten](rechnung-gestalten.md)
-- Monatsabrechnung für alle Pferde auf einmal, bei Ein- und Auszug tagesgenau
-- Dauerrechnungen, Zahlungserinnerungen und Mahnungen
+- Pension je Pferd abrechnen: einmal als Dauerrechnung oder für einen beliebigen Zeitraum, bei Ein- und Auszug anteilig
+- Einmalige Leistungen wie Hufschmied oder Reitstunde erfassen und später berechnen
+- Neue Pensionspreise für mehrere Pferde auf einmal, auch im Voraus
+- Zahlungserinnerungen und Mahnungen
 - Versand per Mail an Kunden und an DATEV
-- Jahresauswertung mit CSV-Export für die Steuerberatung
 
 ![Übersicht der Rechnungen mit offenen und überfälligen Beträgen](bilder/rechnungen.png)
 
@@ -63,9 +64,13 @@ Die Startseite listet auf, was zu tun ist, zum Beispiel überfällige Rechnungen
 - Pferdepensionsverträge mit den Kunden und Pferden aus den Rechnungen erstellen und drucken
 - Nachträge bei Preisänderungen und Kündigungen; beides wird in die Rechnungen übernommen
 - Stallblatt je Pferd mit Notfallnummer und Tierarzt
-- Der Vertragstext ist nicht enthalten. Du schreibst ihn im Programm oder importierst ihn aus einer Datei
+- Pferdekaufverträge, im Auftrag des Besitzers oder für betriebseigene Pferde
+- Leere Verträge zum Ausfüllen von Hand. Ein QR-Code darauf trennt sie beim Einscannen von selbst
+- Die Vertragstexte sind nicht enthalten. Du schreibst sie im Programm oder importierst sie aus einer Datei
 
 ![Ein fertiger Vertrag, dessen Unterschrift noch fehlt](bilder/vertraege.png)
+
+![Ein Pferdekaufvertrag im Auftrag, noch als Entwurf](bilder/kaufvertrag.png)
 
 ## Was du brauchst
 
@@ -97,7 +102,7 @@ Eine Installation ist nicht nötig. Lege die Datei in einen Ordner, in dem sie b
 1. Beim ersten Start den Ordner für deine Daten wählen.
 2. Unter **Einstellungen → Betrieb** Name, Anschrift, Steuernummer, Bankverbindung und Logo eintragen.
 3. In **Rechnungen** Kunden und Pferde anlegen.
-4. In **Verträge** unter **Standardtext** deinen Vertragstext eintragen oder importieren.
+4. In **Verträge** unter **Standardtext** deine Vertragstexte eintragen oder importieren.
 5. Für den Mailversand unter **Einstellungen → Mail an DATEV** dein Mailkonto eintragen.
 
 Jede Funktion ist im Programm unter **Hilfe** beschrieben, mit einem eigenen Reiter für jedes Modul.
@@ -123,7 +128,7 @@ Vor jeder Version laufen diese Prüfungen automatisch. Fällt eine durch, ersche
 
 ## Hinweise
 
-- Das Programm ersetzt keine Steuer- oder Rechtsberatung. Prüfe Rechnungen vor dem Festschreiben und lass deinen Vertragstext anwaltlich ansehen.
+- Das Programm ersetzt keine Steuer- oder Rechtsberatung. Prüfe Rechnungen vor dem Festschreiben und lass deine Vertragstexte anwaltlich ansehen.
 - Alle Namen, Pferde, Anschriften und Beträge in den Bildern sind erfunden.
 - DATEV ist eine Marke der DATEV eG. Das Programm steht in keiner Verbindung zu DATEV.
 
