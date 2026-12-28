@@ -8,7 +8,7 @@ Schrift, Farben, Logo und Aufbau der Rechnung bestimmt eine Vorlage. Das ist ein
 
 ## So geht es
 
-1. In **Rechnungen → Einstellungen** unter „Eigene Rechnungsvorlage“ auf **Mitgelieferte speichern …** klicken.
+1. Unter **Einstellungen → Rechnungen** bei „Eigene Rechnungsvorlage“ auf **Mitgelieferte speichern …** klicken.
 2. Die Datei in einem Texteditor öffnen, unter Windows zum Beispiel im Editor (Notepad). Word eignet sich nicht.
 3. Ändern und speichern.
 4. Im Programm auf **Vorlage einsetzen …** klicken und die Datei auswählen.
@@ -16,7 +16,7 @@ Schrift, Farben, Logo und Aufbau der Rechnung bestimmt eine Vorlage. Das ist ein
 
 Nach jeder weiteren Änderung wiederholst du die Schritte 4 und 5. Vor dem Übernehmen erzeugt das Programm eine Proberechnung. Schlägt sie fehl, bleibt die bisherige Vorlage aktiv, und das Programm zeigt den Fehler an.
 
-Gefällt dir das Ergebnis nicht, führt **Eigene Vorlage entfernen** zurück zur mitgelieferten. Schon festgeschriebene Rechnungen ändern sich nicht.
+Gefällt dir das Ergebnis nicht, führt **Eigene Vorlage entfernen** zurück zur mitgelieferten. Schon fertige Rechnungen ändern sich nicht.
 
 ## Beispiele
 
@@ -25,15 +25,11 @@ Suche in der Datei jeweils die erste Zeile und ersetze sie durch die zweite.
 ### Farbe ändern
 
 ```typ
-#let accent = rgb("#2f4f3a")
+#let accent = rgb(d.design.accent)
 #let accent = rgb("#1f4e79")
 ```
 
-Farbwerte wie `#1f4e79` findest du mit jeder Farbauswahl im Internet. Sollen die Farben aus **Einstellungen → Betrieb** gelten, schreibe stattdessen:
-
-```typ
-#let accent = rgb(d.design.accent)
-```
+Farbwerte wie `#1f4e79` findest du mit jeder Farbauswahl im Internet. Für die Überschriften änderst du genauso die Zeile `#let heading-color = rgb(d.design.heading)`. Ohne Änderung gelten die Farben aus **Einstellungen → Betrieb**.
 
 ### Schrift ändern
 
@@ -47,8 +43,8 @@ Zur Wahl stehen `Liberation Sans`, `Lato` und `Crimson Text` (mit Serifen). Ande
 ### Überschrift größer
 
 ```typ
-#text(15pt, weight: "bold", fill: accent)[#d.title Nr. #d.number]
-#text(20pt, weight: "bold", fill: accent)[#d.title Nr. #d.number]
+#text(15pt, weight: "bold", fill: heading-color)[#d.title Nr. #d.number]
+#text(20pt, weight: "bold", fill: heading-color)[#d.title Nr. #d.number]
 ```
 
 ### QR-Code zum Bezahlen
@@ -102,4 +98,4 @@ Dazu gibt es die Bilder `logo.svg` (wenn `d.has_logo` wahr ist) und `girocode.sv
 
 - **„Fehler in der Rechnungsvorlage“:** Oft fehlt eine Klammer oder ein Anführungszeichen. Mach die letzte Änderung rückgängig und versuche es noch einmal.
 - **„Die Vorlage bettet die E-Rechnungsdaten nicht ein“:** Der Abschnitt `#pdf.attach(…)` fehlt. Kopiere ihn aus der mitgelieferten Vorlage zurück.
-- **Die Farbe auf Mahnungen ändert sich nicht:** Zahlungserinnerungen und Mahnungen haben einen festen Aufbau. Mit einer eigenen Rechnungsvorlage verwenden sie die Farben aus **Einstellungen → Betrieb**.
+- **Die Farbe auf Mahnungen ändert sich nicht:** Zahlungserinnerungen und Mahnungen haben einen festen Aufbau. Sie verwenden immer die Farben aus **Einstellungen → Betrieb**.
